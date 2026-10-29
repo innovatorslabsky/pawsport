@@ -1,0 +1,6 @@
+{
+  "name": "Cat Puzzle Engine & Dev Tools",
+  "description": "Logic puzzle level generator, uniqueness validator, step-by-step logic solver, and developer inspection workbench.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
